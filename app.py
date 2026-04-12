@@ -4,7 +4,9 @@ import sqlite3
 
 app = Flask(__name__, static_folder='static')
 
-db_file = 'database.db'
+import os
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+db_file = os.path.join(BASE_DIR, 'database.db')
 
 def get_db_connection():
     try:
