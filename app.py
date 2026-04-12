@@ -29,7 +29,7 @@ def serve_static(filename):
 @app.route('/api/login', methods=['POST'])
 def api_login():
     data = request.json
-    email = data.get('email')
+    email = data.get('email', '').strip().lower()
     password = data.get('password')
     
     if not email or not password:
@@ -70,7 +70,7 @@ def api_login():
 @app.route('/api/admin/login', methods=['POST'])
 def api_admin_login():
     data = request.json
-    email = data.get('email')
+    email = data.get('email', '').strip().lower()
     password = data.get('password')
     
     if not email or not password:
@@ -113,7 +113,7 @@ def api_admin_login():
 def api_signup():
     data = request.json
     name = data.get('name')
-    email = data.get('email')
+    email = data.get('email', '').strip().lower()
     password = data.get('password')
     
     if not all([name, email, password]):
