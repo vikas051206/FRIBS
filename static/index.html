@@ -111,7 +111,7 @@
       <div class="hero-tag"><i class="fas fa-shield-alt"></i> Intelligent Security</div>
       <h1 class="hero-title">Welcome to <br/><span>FRIBS</span></h1>
       <p class="hero-subtitle">The Fraud-Resistant Intelligent Booking System protecting your transactions in real-time.</p>
-      <button class="btn btn-primary btn-lg" style="margin-top: 2rem;" onclick="navigateTo('loginPage')">
+      <button class="btn btn-primary btn-lg" style="margin-top: 2rem;" onclick="openAuthModal('loginPage')">
         Get Started <i class="fas fa-arrow-right"></i>
       </button>
     </div>
@@ -123,7 +123,7 @@
      ============================================================ -->
 <div id="loginPage" class="modal-overlay">
   <div class="modal auth-card fade-up" style="position:relative; width:90%; max-width:420px; padding:2.5rem; border-radius:1rem;">
-    <button class="modal-close" onclick="navigateTo('landingPage')" style="position: absolute; top: 1rem; right: 1.5rem; background:transparent; border:none; font-size: 1.5rem; cursor:pointer; color:var(--text-muted);"><i class="fas fa-times"></i></button>
+    <button class="modal-close" onclick="closeAuthModal('loginPage')" style="position: absolute; top: 1rem; right: 1.5rem; background:transparent; border:none; font-size: 1.5rem; cursor:pointer; color:var(--text-muted);"><i class="fas fa-times"></i></button>
     <div class="auth-brand">
       <div class="brand-logo">🔐</div>
       <h1>Welcome Back</h1>
@@ -202,7 +202,7 @@
 
     <div class="auth-footer" id="loginRouteFooter">
       Don't have an account?
-      <a href="#" onclick="navigateTo('registerPage');">Create one</a>
+      <a href="#" onclick="closeAuthModal('loginPage'); openAuthModal('registerPage');">Create one</a>
     </div>
   </div>
 </div>
@@ -213,7 +213,7 @@
      ============================================================ -->
 <div id="registerPage" class="modal-overlay">
   <div class="modal auth-card fade-up" style="position:relative; width:90%; max-width:420px; padding:2.5rem; border-radius:1rem;">
-    <button class="modal-close" onclick="navigateTo('landingPage')" style="position: absolute; top: 1rem; right: 1.5rem; background:transparent; border:none; font-size: 1.5rem; cursor:pointer; color:var(--text-muted);"><i class="fas fa-times"></i></button>
+    <button class="modal-close" onclick="closeAuthModal('registerPage')" style="position: absolute; top: 1rem; right: 1.5rem; background:transparent; border:none; font-size: 1.5rem; cursor:pointer; color:var(--text-muted);"><i class="fas fa-times"></i></button>
     <div class="auth-brand">
       <div class="brand-logo">✨</div>
       <h1>Create Account</h1>
@@ -282,7 +282,7 @@
 
     <div class="auth-footer">
       Already have an account?
-      <a href="#" onclick="navigateTo('loginPage');">Sign in</a>
+      <a href="#" onclick="closeAuthModal('registerPage'); openAuthModal('loginPage');">Sign in</a>
     </div>
   </div>
 </div>
